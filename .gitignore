@@ -1,4 +1,28 @@
+# R / RStudio
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
+
+# Copied into place by vitae on every render -- never edit or commit these
+awesome-cv.cls
+moderncv*.sty
+moderncv*.cls
+tweaklist.sty
+colors.tex
+fonts/
+
+# LaTeX and knitr build artifacts
+*.aux
+*.log
+*.out
+*.tex
+*.knit.md
+*.utf8.md
+*_cache/
+*_files/
+
+# output/CV-Aldilas.pdf is deliberately NOT ignored -- the built CV is committed.
+
+# macOS
+.DS_Store
