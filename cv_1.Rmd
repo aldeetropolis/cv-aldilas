@@ -1,0 +1,76 @@
+---
+name: Aldilas Achmad
+surname: Nursetyo
+qualifications: "MD, MS"
+position: "Researcher & Technical Officer"
+address: "Center for Tropical Medicine, Universitas Gadjah Mada"
+phone: +62 81 391 699 700
+www: aldeetropolis.github.io
+email: "mail.aldilas@gmail.com"
+twitter: aldilasachmad
+github: aldeetropolis
+linkedin: aldilas-achmad-nursetyo
+date: "`r format(Sys.time(), '%d %B %Y')`"
+output:
+  vitae::awesomecv:
+    keep_tex: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(tidyverse)
+library(vitae)
+```
+
+```{r data}
+education <- tribble(
+  ~ degree, ~ year, ~ institution, ~ where,
+  "Bachelor of Medicine", "2007-2012", "Faculty of Medicine and Health Sciences, Universitas Muhammadiyah Yogyakarta", "Yogyakarta, Indonesia",
+  "Medical Doctor", "2012-2014", "Faculty of Medicine and Health Sciences, Universitas Muhammadiyah Yogyakarta", "Yogyakarta, Indonesia",
+  "Master of Science (Biomedical Informatics)", "2017-2019", "Graduate Institute of Biomedical Informatics, Taipei Medical University", "ROC Taiwan",
+)
+
+employment <- tribble(
+  ~ role, ~ company, ~ loc, ~ dates, ~ details,
+  "Researcher", "Center for Tropical Medicine, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2020-present", 
+  list("AI for Pandemic Preparedness Project (AI4PEP) Project: as Program Manager handle communication with donors from IDRC and UK FCDO; develop implementation roadmap for artificial intelligence in pilot site (Yogyakarta Special Province) using AI-based forecasting platform and LLM-based syndromic surveillance to enhance capacity in predictive analysis to prevent infectious disease outbreak"),
+  "Consultant", "World Bank Group", "Jakarta, Indonesia", "2021-2024", 
+  list("Provide technical assistance on interoperability in Satu Sehat using FHIR", 
+       "Provide technical assistance for interoperability between TB reporting, Satu Sehat Platform, and BPJS"),
+  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2017-2023", 
+  list("INSPIRASI Project: Analyse Indonesia national health insurance claims on capability to monitor potentially outbreak infectious disease surveillance using time series analysis and data visualization. Designing dashboard presentation of infectious disease surveillance using Indonesia national health insurance claims data to support potentially outbreak infectious disease surveillance program in Indonesia. Writing scientific publication on quality of Early Warning and Response System reporting in primary health care facility. Writing policy brief on implementation of Public Health Emergency Operation Center in regional settings.",
+       "As Co-Principal Investigator for evaluation of healthcare system gaps with a focus on IBD, cancer, rare diseases and PDT treatment in Indonesia funded by African Medical Research Foundation (AMREF).",
+       "Developing monitoring and evaluation system for family planning program in National Family Planning Coordinating Agency (BKKBN)"),
+  "Researcher", "Sinergi Sehat Indonesia", "Yogyakarta, Indonesia", "2020-2023", 
+  list("Conducting Post-Abortion Care Supply Chain Management assessment in Indonesia involving MoH, public health office staffs, public health center staffs, hospital staffs, and post-abortion care logistics supplier.; Responsible for designing methodology and instruments.; Responsible for data quantitative and qualitative data collection and analysis.",
+       "Develop assessment tools analyse quantitative and qualitative analysis on evaluation of TB Children program in Indonesia"),
+  "General Practitioner", "Apotek Viva Generik", "Yogyakarta, Indonesia", "2020-2021", list("Medical doctor"),
+  "Research Assistant", "International Center for Health Information Technology, Taipei Medical University", "Taipei, ROC Taiwan", "2018-2019", list("Assist professor on manuscript writing"),
+  "Intern", "RSUD Inche Abdoel Moeis", "Samarinda, Indonesia", "2015-2016", list("Medical doctor intern")
+)
+```
+
+
+# Summary of Experience
+
+I'm a medical doctor and biomedical informatician with 10+ years bridging clinical medicine, AI/machine learning, and public-health surveillance across Indonesia and Southeast Asia. Currently shaping infectious-disease surveillance data standards for the ASEAN region. Proven record translating health data into decision-ready systems — from national insurance-claims surveillance to AI-based outbreak forecasting — and managing multi-donor, multi-country programs.
+
+# Education
+
+```{r}
+detailed_entries(education, degree, year, institution, where)
+```
+
+# Employment
+
+```{r}
+detailed_entries(employment, role, dates, company, loc, details)
+```
+
+# Publications
+
+```{r}
+bibliography_entries("publications.bib") %>%
+  arrange(desc(issued)) |> 
+  slice_head(n = 10)
+```

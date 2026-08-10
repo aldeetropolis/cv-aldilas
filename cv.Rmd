@@ -110,8 +110,6 @@ detailed_entries(employment, role, dates, company, loc, details)
 detailed_entries(projects, role, dates, project, funder, details)
 ```
 
-\newpage
-
 # Organization
 
 ```{r}
