@@ -35,27 +35,47 @@ employment <- tribble(
   "Technical Officer - Data Analyst", "ASEAN Biological Threats Surveillance Centre (ABVC)", "Jakarta, Indonesia", "2023-present",
   list("Main role including collecting, validating, managing, analyzing, and visualizing epidemiological data for timely and quality-assured surveillance and reporting. The role includes developing databases and analytical tools, conducting routine, thematic, predictive, and disease-forecasting analyses, producing dashboards and communicable-disease reports, improving ABVC information systems, establishing data-management procedures, collaborating with regional stakeholders, and providing technical capacity-building support. Expected outputs include validated datasets, a well-documented epidemiological database, high-quality analytical products and visualizations, regular reports for ASEAN Member States, strengthened information systems, and progress reports."),
   "Researcher", "Center for Tropical Medicine, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2020-present", 
-  list("AI for Pandemic Preparedness Project (AI4PEP) Project: as Program Manager handle communication with donors from IDRC and UK FCDO; develop implementation roadmap for artificial intelligence in pilot site (Yogyakarta Special Province) using AI-based forecasting platform and LLM-based syndromic surveillance to enhance capacity in predictive analysis to prevent infectious disease outbreak"),
+  list("As Program Manager in AI for Pandemic Preparedness Project (AI4PEP) handle communication with donors from IDRC and UK FCDO", "develop implementation roadmap for artificial intelligence in pilot site (Yogyakarta Special Province) using AI-based forecasting platform", "Develop LLM-based syndromic surveillance to enhance capacity in predictive analysis to prevent infectious disease outbreak"),
   "Consultant", "World Bank Group", "Jakarta, Indonesia", "2021-2024", 
   list("Provide technical assistance on interoperability in Satu Sehat using FHIR", 
        "Provide technical assistance for interoperability between TB reporting, Satu Sehat Platform, and BPJS"),
-  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2017-2023", 
-  list("INSPIRASI Project: Analyse Indonesia national health insurance claims on capability to monitor potentially outbreak infectious disease surveillance using time series analysis and data visualization. Designing dashboard presentation of infectious disease surveillance using Indonesia national health insurance claims data to support potentially outbreak infectious disease surveillance program in Indonesia. Writing scientific publication on quality of Early Warning and Response System reporting in primary health care facility. Writing policy brief on implementation of Public Health Emergency Operation Center in regional settings.",
-       "As Co-Principal Investigator for evaluation of healthcare system gaps with a focus on IBD, cancer, rare diseases and PDT treatment in Indonesia funded by African Medical Research Foundation (AMREF).",
+  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2020-2023", 
+  list("As researcher in INSPIRASI Project performing analysis on Indonesia national health insurance claims on capability to monitor potentially outbreak infectious disease surveillance using time series analysis and data visualization.", "Designing dashboard presentation of infectious disease surveillance using Indonesia national health insurance claims data to support potentially outbreak infectious disease surveillance program in Indonesia.", "Writing scientific publication on quality of Early Warning and Response System reporting in primary health care facility.", "Writing policy brief on implementation of Public Health Emergency Operation Center in regional settings.",
+  "As Co-Principal Investigator for evaluation of healthcare system gaps with a focus on IBD, cancer, rare diseases and PDT treatment in Indonesia funded by African Medical Research Foundation (AMREF).",
        "Developing monitoring and evaluation system for family planning program in National Family Planning Coordinating Agency (BKKBN)"),
   "Researcher", "Sinergi Sehat Indonesia", "Yogyakarta, Indonesia", "2020-2023", 
-  list("Conducting Post-Abortion Care Supply Chain Management assessment in Indonesia involving MoH, public health office staffs, public health center staffs, hospital staffs, and post-abortion care logistics supplier.; Responsible for designing methodology and instruments.; Responsible for data quantitative and qualitative data collection and analysis.",
-       "Develop assessment tools analyse quantitative and qualitative analysis on evaluation of TB Children program in Indonesia"),
-  "General Practitioner", "Apotek Viva Generik", "Yogyakarta, Indonesia", "2020-2021", list("Medical doctor"),
-  "Research Assistant", "International Center for Health Information Technology, Taipei Medical University", "Taipei, ROC Taiwan", "2018-2019", list("Assist professor on manuscript writing"),
-  "Intern", "RSUD Inche Abdoel Moeis", "Samarinda, Indonesia", "2015-2016", list("Medical doctor intern")
+  list("Conducting Post-Abortion Care Supply Chain Management assessment in Indonesia involving MoH, public health office staffs, public health center staffs, hospital staffs, and post-abortion care logistics supplier.",
+       "Develop assessment tools, analyse quantitative and qualitative analysis on evaluation of TB Children program in Indonesia"),
+  "Research Assistant", "International Center for Health Information Technology, Taipei Medical University", "Taipei, Taiwan", "2018-2019", list("Assist in virtual reality in elderly care project, and assist in data collection and analysis for research on health informatics"),
+  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2017-2018", 
+  list("Developing monitoring dashboard for Indonesia Population and Family Planning Program",
+  "Provide technical assistance for district level Population and Family Planning Board Staff on data collection, analysis, reporting, and visualization."),
+  "Intern", "RSUD Inche Abdoel Moeis", "Samarinda, Indonesia", "2015-2016", list("Perform duty in emergency room, inpatient ward, and outpatient clinic")
+)
+
+trainings <- tribble(
+  ~ title, ~ year, ~ organizer,
+  "Workshop on Responsible AI in Health", "2026", "HealthAI",
+  "Population Health Informatics", "2023", "BRAC James P. Grant School of Public Health, BRAC University",
+  "AeHIN FHIR Training", "2022", "Asia e-Health Information Network (AeHIN)",
+  "International Partnership of Health Informatics Education (IPHIE) Master Class", "2018", "University of Amsterdam",
+)
+
+talks <- tribble(
+  ~ title, ~ year, ~ organizer, ~role,
+  "Navigating the Ethical Landscape of AI-Driven Infectious Disease Surveillance", "2026", "International Pandemic Science Conference", "Poster Presentation",
+  "Dengue Epidemiology and Need for Integrated Surveillance", "2025", "Science Summit, UNGA", "Panelist",
+  "AI Integrated Dengue Surveillance", "2025", "ASEAN Dengue Day 2025, Universitas Gadjah Mada", "Panelist",
+  "Use of AI Innovation for Pandemic Preparedness", "2024", "Indonesian Epidemiologist Association, Yogyakarta Chapter", "Speaker",
 )
 ```
 
 
 # Summary of Experience
 
-I'm a medical doctor and biomedical informatician with 10+ years bridging clinical medicine, AI/machine learning, and public-health surveillance across Indonesia and Southeast Asia. Currently shaping infectious-disease surveillance data standards for the ASEAN region. Proven record translating health data into decision-ready systems — from national insurance-claims surveillance to AI-based outbreak forecasting — and managing multi-donor, multi-country programs.
+\begin{cvparagraph}
+I'm a medical doctor and biomedical informatician with 10+ years bridging clinical medicine, AI/machine learning, and public-health surveillance across Indonesia and Southeast Asia. Currently shaping infectious-disease surveillance on biological threats mechanism for the ASEAN region. Proven record translating health data into decision-ready systems — from national insurance-claims surveillance to AI-based outbreak forecasting — and managing multi-donor, multi-country programs.
+\end{cvparagraph}
 
 # Education
 
@@ -69,10 +89,22 @@ detailed_entries(education, degree, year, institution, where)
 detailed_entries(employment, role, dates, company, loc, details)
 ```
 
-# Publications (10 latest)
+# Workshops and Trainings
+
+```{r}
+detailed_entries(trainings, organizer, year, title)
+```
+
+# Talks and Presentations
+
+```{r}
+detailed_entries(talks, organizer, year, title, role)
+```
+
+# Publications (5 latest)
 
 ```{r}
 bibliography_entries("publications.bib") %>%
   arrange(desc(issued)) |> 
-  slice_head(n = 10)
+  slice_head(n = 5)
 ```
