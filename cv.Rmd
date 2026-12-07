@@ -2,8 +2,8 @@
 name: Aldilas Achmad
 surname: Nursetyo
 qualifications: "MD, MS"
-position: "Researcher & Technical Officer"
-address: "Center for Tropical Medicine, Universitas Gadjah Mada"
+position: "Technical Officer - Data Analyst"
+address: "ASEAN Biological Threats Surveillance Centre (ABVC)"
 phone: +62 81 391 699 700
 www: aldeetropolis.github.io
 email: "mail.aldilas@gmail.com"
@@ -27,70 +27,49 @@ education <- tribble(
   ~ degree, ~ year, ~ institution, ~ where,
   "Bachelor of Medicine", "2007-2012", "Faculty of Medicine and Health Sciences, Universitas Muhammadiyah Yogyakarta", "Yogyakarta, Indonesia",
   "Medical Doctor", "2012-2014", "Faculty of Medicine and Health Sciences, Universitas Muhammadiyah Yogyakarta", "Yogyakarta, Indonesia",
-  "Master of Science (Biomedical Informatics)", "2017-2019", "Graduate Institute of Biomedical Informatics, Taipei Medical University", "ROC Taiwan",
+  "Master of Science (Biomedical Informatics)", "2017-2019", "Graduate Institute of Biomedical Informatics, Taipei Medical University", "Taipei, Taiwan",
 )
 
 employment <- tribble(
   ~ role, ~ company, ~ loc, ~ dates, ~ details,
-  "Researcher", "Center for Tropical Medicine, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2020-present", 
-  list("AI for Pandemic Preparedness Project (AI4PEP) Project: as Program Manager handle communication with donors from IDRC and UK FCDO; develop implementation roadmap for artificial intelligence in pilot site (Yogyakarta Special Province) using AI-based forecasting platform and LLM-based syndromic surveillance to enhance capacity in predictive analysis to prevent infectious disease outbreak"),
-  "Consultant", "World Bank Group", "Jakarta, Indonesia", "2021-2024", 
+  "Technical Officer - Data Analyst", "ASEAN Biological Threats Surveillance Centre (ABVC)", "Jakarta, Indonesia", "2023-present",
+  list("Main role including collecting, validating, managing, analyzing, and visualizing epidemiological data for timely and quality-assured surveillance and reporting. The role includes developing databases and analytical tools, conducting routine, thematic, predictive, and disease-forecasting analyses, producing dashboards and communicable-disease reports, improving ABVC information systems, establishing data-management procedures, collaborating with regional stakeholders, and providing technical capacity-building support. Expected outputs include validated datasets, a well-documented epidemiological database, high-quality analytical products and visualizations, regular reports for ASEAN Member States, strengthened information systems, and progress reports."),
+  "Researcher", "Center for Tropical Medicine, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2020-2023", 
+  list("As Co Principal Investigator in AI for Pandemic Preparedness Project (AI4PEP) handle communication with donors from IDRC and UK FCDO", 
+       "Develop implementation roadmap for artificial intelligence in pilot site (Yogyakarta Special Province) using AI-based forecasting platform", 
+       "Develop LLM-based syndromic surveillance to enhance capacity in predictive analysis to prevent infectious disease outbreak"),
+  "Consultant", "World Bank Group", "Jakarta, Indonesia", "2021-2023", 
   list("Provide technical assistance on interoperability in Satu Sehat using FHIR", 
        "Provide technical assistance for interoperability between TB reporting, Satu Sehat Platform, and BPJS"),
-  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2017-2023", 
-  list("INSPIRASI Project: Analyse Indonesia national health insurance claims on capability to monitor potentially outbreak infectious disease surveillance using time series analysis and data visualization. Designing dashboard presentation of infectious disease surveillance using Indonesia national health insurance claims data to support potentially outbreak infectious disease surveillance program in Indonesia. Writing scientific publication on quality of Early Warning and Response System reporting in primary health care facility. Writing policy brief on implementation of Public Health Emergency Operation Center in regional settings.",
-       "As Co-Principal Investigator for evaluation of healthcare system gaps with a focus on IBD, cancer, rare diseases and PDT treatment in Indonesia funded by African Medical Research Foundation (AMREF).",
+  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2020-2023", 
+  list("As researcher in INSPIRASI Project performing analysis on Indonesia national health insurance claims on capability to monitor potentially outbreak infectious disease surveillance using time series analysis and data visualization.", "Designing dashboard presentation of infectious disease surveillance using Indonesia national health insurance claims data to support potentially outbreak infectious disease surveillance program in Indonesia.", "Writing scientific publication on quality of Early Warning and Response System reporting in primary health care facility.", "Writing policy brief on implementation of Public Health Emergency Operation Center in regional settings.",
+  "As Co-Principal Investigator for evaluation of healthcare system gaps with a focus on IBD, cancer, rare diseases and PDT treatment in Indonesia funded by African Medical Research Foundation (AMREF).",
        "Developing monitoring and evaluation system for family planning program in National Family Planning Coordinating Agency (BKKBN)"),
   "Researcher", "Sinergi Sehat Indonesia", "Yogyakarta, Indonesia", "2020-2023", 
-  list("Conducting Post-Abortion Care Supply Chain Management assessment in Indonesia involving MoH, public health office staffs, public health center staffs, hospital staffs, and post-abortion care logistics supplier.; Responsible for designing methodology and instruments.; Responsible for data quantitative and qualitative data collection and analysis.",
-       "Develop assessment tools analyse quantitative and qualitative analysis on evaluation of TB Children program in Indonesia"),
-  "General Practitioner", "Apotek Viva Generik", "Yogyakarta, Indonesia", "2020-2021", list("Medical doctor"),
-  "Research Assistant", "International Center for Health Information Technology, Taipei Medical University", "Taipei, ROC Taiwan", "2018-2019", list("Assist professor on manuscript writing"),
-  "Intern", "RSUD Inche Abdoel Moeis", "Samarinda, Indonesia", "2015-2016", list("Medical doctor intern")
-)
-
-projects <- tribble(
-  ~ project, ~ funder, ~ role, ~ dates, ~ details,
-  "Improving Quality of Disease Preparedness, Surveillance & Response In Indonesia (INSPIRASI)", "Funded by CDC", "Researcher", "2021-present",
-  list("Analyse Indonesia national health insurance claims on capability to monitor potentially outbreak infectious disease surveillance using time series analysis and data visualization.",
-       "Designing dashboard presentation of infectious disease surveillance using Indonesia national health insurance claims data to support potentially outbreak infectious disease surveillance program in Indonesia.",
-       "Writing scientific publication on quality of Early Warning and Response System reporting in primary health care facility.",
-       "Writing policy brief on implementation of Public Health Emergency Operation Center in regional settings."),
-  "Integrated Health Surveillance System Supporting COVID-19 Emergency Response Operations", "Funded by World Bank Group", "Consultant", "2021-2022",
-  list("Analyse workflow of Allrecord TC-19, an application used by Indonesia government to collect PCR and rapid antigen result for COVID-19 surveillance.",
-       "Building online user guideline for Allrecord TC-19 application to help user get the update from the app.",
-       "Held two batch of one week FHIR workshops for public/private hospitals, HIMS vendors, and healthcare startups."),
-  "Evaluation of Healthcare Gaps in Indonesian Health System", "African Medical and Research Foundation (AMREF)", "Co-Principal Investigator", "2022",
-  list("Assisting Principal Investigator in conducting evaluation of healthcare system gaps with a focus on IBD, cancer, rare diseases and PDT treatment in Indonesia",
-       "Developing both quantitative and qualitative data collection methods from the stakeholders including governmental authorities, public and private healthcare providers (hospitals and primary care), healthcare NGOs, pharmaceutical companies",
-       "Coordinating field researcher in conducting data collection at national and regional level."),
-  "Post-Abortion Care Supply Chain Management Assessment in Indonesia", "Funded by Ipas", "Consultant", "2020",
   list("Conducting Post-Abortion Care Supply Chain Management assessment in Indonesia involving MoH, public health office staffs, public health center staffs, hospital staffs, and post-abortion care logistics supplier.",
-       "Responsible for designing methodology and instruments.",
-       "Responsible for data quantitative and qualitative data collection and analysis."),
-  "Evaluation of Clinical Pathway Implementation in General Hospital in Indonesia", "Funded by Research and Development Ministry of Health Indonesia", "Field Researcher Coordinator", "2019",
-  list("Coordinating with Principal Investigator in conducting data collection in the field",
-       "Coordination with the hospital for data collection procedure",
-       "Coordination with several enumerator for conducting data collection",
-       "Preparing qualitative data collection report (transcription and verbatim) to Principal Investigator."),
-  "Developing Monitoring and Evaluation System for Family Planning Program in National Family Planning Coordinating Agency (BKKBN)", "Funded by Bill-Melinda Gates Foundation (BMGF)", "Information Technology Specialist", "2016-2017",
-  list("Doing needs assessment on monitoring and evaluation capacity in BKKBN. Then from the assessment result, designing monitoring and evaluation information system in national, regional, and district levels.")
+       "Develop assessment tools, analyse quantitative and qualitative analysis on evaluation of TB Children program in Indonesia"),
+  "Research Assistant", "International Center for Health Information Technology, Taipei Medical University", "Taipei, Taiwan", "2018-2019", list("Assist in virtual reality in elderly care project, and assist in data collection and analysis for research on health informatics"),
+  "Researcher", "Center for Health Policy and Management, Universitas Gadjah Mada", "Yogyakarta, Indonesia", "2017-2018", 
+  list("Developing monitoring dashboard for Indonesia Population and Family Planning Program",
+  "Provide technical assistance for district level Population and Family Planning Board Staff on data collection, analysis, reporting, and visualization."),
+  "Intern", "RSUD Inche Abdoel Moeis", "Samarinda, Indonesia", "2015-2016", list("Perform duty in emergency room, inpatient ward, and outpatient clinic")
 )
 
-organizations <- tribble(
-  ~ organization, ~ dates,
-  "Asia e-Health Information Network (AeHIN)", "2016-present",
-  "Junior Doctor Networks Indonesia", "2019-2023",
-  "Medical Research and Science Club, Universitas Muhammadiyah Yogyakarta", "2009-2012",
-  "Indonesia Medical Student Executive Board Association", "2008-2010",
-  "Medical Student Association, Universitas Muhammadiyah Yogyakarta", "2007-2009"
+trainings <- tribble(
+  ~ title, ~ year, ~ organizer,
+  "Workshop on Responsible AI in Health", "2026", "HealthAI",
+  "Population Health Informatics", "2023", "BRAC James P. Grant School of Public Health, BRAC University",
+  "AeHIN FHIR Training", "2022", "Asia e-Health Information Network (AeHIN)",
+  "International Partnership of Health Informatics Education (IPHIE) Master Class", "2018", "University of Amsterdam",
 )
 ```
 
 
 # Summary of Experience
 
-Since 2015, Aldilas has been actively provide contribution and development for Indonesia Health Information System both at national and regional level, either academically through publications or direct consultancy. He has experience in developing monitoring and evaluation system in National Family Planning Coordinating Agency (BKKBN) and strengthening national disease surveillance system, especially for early warning and response system (EWARS). Recently he also active as Technical Working Group member for Indonesia National Health Information development. He also experienced in research methodology, either quantitative or qualitative methodology, while demonstrating excellence scientific writing and publication experience. Currently, he is active as researcher in Center for Health Policy and Management, Universitas Gadjah Mada, Indonesia.
+\begin{cvparagraph}
+I'm a medical doctor and biomedical informatician with 10+ years bridging clinical medicine, AI/machine learning, and public-health surveillance across Indonesia and Southeast Asia. Currently shaping infectious-disease surveillance on biological threats mechanism for the ASEAN region. Proven record translating health data into decision-ready systems — from national insurance-claims surveillance to AI-based outbreak forecasting — and managing multi-donor, multi-country programs.
+\end{cvparagraph}
 
 # Education
 
@@ -104,21 +83,16 @@ detailed_entries(education, degree, year, institution, where)
 detailed_entries(employment, role, dates, company, loc, details)
 ```
 
-# Projects
+# Workshops and Trainings
 
 ```{r}
-detailed_entries(projects, role, dates, project, funder, details)
+detailed_entries(trainings, organizer, year, title)
 ```
 
-# Organization
-
-```{r}
-brief_entries(organizations, organization, dates)
-```
-
-# Publications
+# Latest 5 peer-reviewed publications
 
 ```{r}
 bibliography_entries("publications.bib") %>%
-  arrange(desc(issued))
+  arrange(desc(issued)) |> 
+  slice_head(n = 5)
 ```
